@@ -1,8 +1,5 @@
 # Ultra's Cfru n' Dpe Expansions Wiki
 
-## 1. General Information
-## 2. Important Flags and Variables
-
 # 1) General Information
 
 ## Counts
