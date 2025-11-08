@@ -19,8 +19,12 @@ Debug Screen Offset 0x10456BF
 
 ## Tera Icon table
 At offset 0x800000 There is a custom table that contains all Tera Type icons used
-on the summary screen, feel free to remove it, as it doesnt break anything
+on the summary screen, feel free to remove it, as it doesnt break anything.
 
 ## Battle Gimmicks Bugs
-Battle Gimmicks such as Mega Evolution and Dynamaxing will break if used together
-EX: A Pokémon holding its Mega stone is unable to Dynamax/Gigantamax
+Battle Gimmicks such as Mega Evolution and Dynamaxing will break if used together.
+EX: A Pokémon holding its Mega stone is unable to Dynamax/Gigantamax.
+
+## Follower Pokémon
+Follower Pokémon don't work, they *can* be activated but their Palettes wont be loaded
+correctly.
