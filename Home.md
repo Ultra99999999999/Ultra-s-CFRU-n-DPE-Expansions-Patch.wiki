@@ -1,27 +1,20 @@
 # Ultra's Cfru n' Dpe Expansions Wiki
 
-# 1) General Information
+>A Rom Base for Pokémon Fire Red based on Cfru and Dpe Expansions that is designed to be used with Hex Maniac Advance program. Ucdep is easy to patch and start hacking, so what are you waiting?
+CFRU and DPE are forks from Cfru/Dev Builds
 
-## Counts
-* There are 1439 Pokémon entries (Alternate Forms count as different Pokémon)
-* There are 779 Item Entries, with the 3 last ones being Free Space
-* There are 893 Move Entries, be careful when editing Z-Moves and G-Max, they can break easily
-* There are 255 abilities Entries, **BUT** some abilities are hardcoded to certain Pokémon
-Ex: Palafin will always have Zero to Hero
+>WARNING!!! Ucdep's still a beta, so Bugs are expected!
+>If you found any bugs please report them through discord! My account: ultrabruh9
 
-## Red NPC
-In Pallet Town map (3,0) there is a Red NPC that gives you acess to the Debug Menu
-for easy testing, feel free to remove it.
-Debug Screen Offset 0x10456BF
 
-## Tera Icon table
-At offset 0x800000 There is a custom table that contains all Tera Type icons used
-on the summary screen, feel free to remove it, as it doesnt break anything.
 
-## Battle Gimmicks Bugs
-Battle Gimmicks such as Mega Evolution and Dynamaxing will break if used together.
-EX: A Pokémon holding its Mega stone is unable to Dynamax/Gigantamax.
+# Topics
 
-## Follower Pokémon
-Follower Pokémon don't work, they *can* be activated but their Palettes wont be loaded
-correctly.
+1. # General Info.
+   General information: Number of things, How to use certain mechanics, etc...
+
+2. # Flags/Variables
+   Important Flags and Variables that can customize your game.
+
+3. # Bugs
+   Discovered bugs.
