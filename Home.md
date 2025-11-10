@@ -10,11 +10,14 @@ CFRU and DPE are forks from Cfru/Dev Builds
 
 # Topics
 
-1. # General Info.
+1. # Setup and how to Patch
+   Ucdep Patching process.
+
+2. # General Info.
    General information: Number of things, How to use certain mechanics, etc...
 
-2. # Flags/Variables
+3. # Flags/Variables
    Important Flags and Variables that can customize your game.
 
-3. # Bugs
+4. # Bugs
    Discovered bugs.
