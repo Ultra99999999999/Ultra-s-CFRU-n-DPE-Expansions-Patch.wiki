@@ -15,3 +15,7 @@
 Follower Pokémon do not work fully, as they palettes do not load correctly, if they did
 the main pallet system would break.<br>
 They *can* be activated but will look ugly.
+
+# Battle Bugs
+Battle gimmicks such as: Megas, Dynamax and Terastallization, don't work really when used together<br>
+Ex: Dynamax/Gigantamax will not work if a Pokémon is holding its(or any?) Mega Stone.
